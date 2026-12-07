@@ -1,0 +1,183 @@
+[
+    {
+        "id": "q1",
+        "question": "How many days can employees work remotely?",
+        "question_type": "direct",
+        "expected_answer": "Employees can work remotely up to three days per week with manager approval.",
+        "relevant_chunks": [
+            "chunk_1"
+        ],
+        "retrieved_ids": [
+            "chunk_1",
+            "chunk_2",
+            "chunk_0"
+        ],
+        "retrieved_context": "[1] Employees can work remotely up to three days per week with manager approval.\n[2] # Employee Benefits Policy ## Annual Leave Full-time employees receive 20 days of annual leave per year. ## Sick Leave Employees receive 10 days of paid sick leave per year. ## Professional Development Employees can request up to $1,500 annually for approved training.\n[3] IT security policy Employees must use multi-factor authentication when accessing company systems. Passwords must not be shared with other employees. All security incidents must be reported to the IT team.",
+        "source_registry": {
+            "1": {
+                "chunk_id": "chunk_1",
+                "content": "Employees can work remotely up to three days per week with manager approval."
+            },
+            "2": {
+                "chunk_id": "chunk_2",
+                "content": "# Employee Benefits Policy ## Annual Leave Full-time employees receive 20 days of annual leave per year. ## Sick Leave Employees receive 10 days of paid sick leave per year. ## Professional Development Employees can request up to $1,500 annually for approved training."
+            },
+            "3": {
+                "chunk_id": "chunk_0",
+                "content": "IT security policy Employees must use multi-factor authentication when accessing company systems. Passwords must not be shared with other employees. All security incidents must be reported to the IT team."
+            }
+        },
+        "generated_answer": "Employees can work remotely up to three days per week with manager approval."
+    },
+    {
+        "id": "q2",
+        "question": "Am I allowed to do my job from home?",
+        "question_type": "semantic",
+        "expected_answer": "Employees can work remotely up to three days per week with manager approval.",
+        "relevant_chunks": [
+            "chunk_1"
+        ],
+        "retrieved_ids": [
+            "chunk_1",
+            "chunk_24",
+            "chunk_0"
+        ],
+        "retrieved_context": "[1] Employees can work remotely up to three days per week with manager approval.\n[2] where we partition [tn, tf] into N evenly-spaced bins and then draw one sample uniformly at random from within each bin: ti ∼U \u0014 tn + i −1 N (tf −tn), tn + i N (tf −tn) \u0015 . (2) Although we use a discrete set of samples to estimate the integral, stratiﬁed sampling enables us to represent a continuous scene representation because it results in the MLP being evaluated at continuous positions over the course of optimization. We use these samples to estimate C(r) with the quadrature rule discussed in the volume rendering review by Max [26]: ˆC(r) = N X i=1 Ti(1 −exp(−σiδi))ci , where Ti = exp  − i−1 X j=1 σjδj  , (3) where δi = ti+1 −ti is the distance between adjacent samples. This function for calculating ˆC(r) from the set of (ci, σi) values is trivially diﬀerentiable and reduces to traditional alpha\n[3] IT security policy Employees must use multi-factor authentication when accessing company systems. Passwords must not be shared with other employees. All security incidents must be reported to the IT team.",
+        "source_registry": {
+            "1": {
+                "chunk_id": "chunk_1",
+                "content": "Employees can work remotely up to three days per week with manager approval."
+            },
+            "2": {
+                "chunk_id": "chunk_24",
+                "content": "where we partition [tn, tf] into N evenly-spaced bins and then draw one sample uniformly at random from within each bin: ti ∼U \u0014 tn + i −1 N (tf −tn), tn + i N (tf −tn) \u0015 . (2) Although we use a discrete set of samples to estimate the integral, stratiﬁed sampling enables us to represent a continuous scene representation because it results in the MLP being evaluated at continuous positions over the course of optimization. We use these samples to estimate C(r) with the quadrature rule discussed in the volume rendering review by Max [26]: ˆC(r) = N X i=1 Ti(1 −exp(−σiδi))ci , where Ti = exp  − i−1 X j=1 σjδj  , (3) where δi = ti+1 −ti is the distance between adjacent samples. This function for calculating ˆC(r) from the set of (ci, σi) values is trivially diﬀerentiable and reduces to traditional alpha"
+            },
+            "3": {
+                "chunk_id": "chunk_0",
+                "content": "IT security policy Employees must use multi-factor authentication when accessing company systems. Passwords must not be shared with other employees. All security incidents must be reported to the IT team."
+            }
+        },
+        "generated_answer": "Based on the information provided, employees can work remotely up to three days per week with manager approval."
+    },
+    {
+        "id": "q3",
+        "question": "What is the professional development allowance?",
+        "question_type": "keyword",
+        "expected_answer": "Employees can request up to $1,500 annually for approved training.",
+        "relevant_chunks": [
+            "chunk_2"
+        ],
+        "retrieved_ids": [
+            "chunk_2",
+            "chunk_1",
+            "chunk_60"
+        ],
+        "retrieved_context": "[1] # Employee Benefits Policy ## Annual Leave Full-time employees receive 20 days of annual leave per year. ## Sick Leave Employees receive 10 days of paid sick leave per year. ## Professional Development Employees can request up to $1,500 annually for approved training.\n[2] Employees can work remotely up to three days per week with manager approval.\n[3] NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis 17 43. Srinivasan, P.P., Tucker, R., Barron, J.T., Ramamoorthi, R., Ng, R., Snavely, N.: Pushing the boundaries of view extrapolation with multiplane images. In: CVPR (2019) 44. Stanley, K.O.: Compositional pattern producing networks: A novel abstraction of development. Genetic programming and evolvable machines (2007) 45. Szeliski, R., Golland, P.: Stereo matching with transparency and matting. In: ICCV (1998) 46. Tulsiani, S., Zhou, T., Efros, A.A., Malik, J.: Multi-view supervision for single-view reconstruction via diﬀerentiable ray consistency. In: CVPR (2017) 47. Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A.N., Kaiser, L., Polosukhin, I.: Attention is all you need. In: NeurIPS (2017) 48. Waechter, M., Moehrle, N., Goesele, M.: Let there be color! Large-scale texturing of 3D reconstructions. In: ECCV (2014) 49. Wood, D.N., Azuma, D.I., Aldinger, K., Curless, B., Duchamp, T., Salesin, D.H., Stuetzle, W.: Surface light",
+        "source_registry": {
+            "1": {
+                "chunk_id": "chunk_2",
+                "content": "# Employee Benefits Policy ## Annual Leave Full-time employees receive 20 days of annual leave per year. ## Sick Leave Employees receive 10 days of paid sick leave per year. ## Professional Development Employees can request up to $1,500 annually for approved training."
+            },
+            "2": {
+                "chunk_id": "chunk_1",
+                "content": "Employees can work remotely up to three days per week with manager approval."
+            },
+            "3": {
+                "chunk_id": "chunk_60",
+                "content": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis 17 43. Srinivasan, P.P., Tucker, R., Barron, J.T., Ramamoorthi, R., Ng, R., Snavely, N.: Pushing the boundaries of view extrapolation with multiplane images. In: CVPR (2019) 44. Stanley, K.O.: Compositional pattern producing networks: A novel abstraction of development. Genetic programming and evolvable machines (2007) 45. Szeliski, R., Golland, P.: Stereo matching with transparency and matting. In: ICCV (1998) 46. Tulsiani, S., Zhou, T., Efros, A.A., Malik, J.: Multi-view supervision for single-view reconstruction via diﬀerentiable ray consistency. In: CVPR (2017) 47. Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A.N., Kaiser, L., Polosukhin, I.: Attention is all you need. In: NeurIPS (2017) 48. Waechter, M., Moehrle, N., Goesele, M.: Let there be color! Large-scale texturing of 3D reconstructions. In: ECCV (2014) 49. Wood, D.N., Azuma, D.I., Aldinger, K., Curless, B., Duchamp, T., Salesin, D.H., Stuetzle, W.: Surface light"
+            }
+        },
+        "generated_answer": "The professional development allowance for employees is up to $1,500 annually for approved training."
+    },
+    {
+        "id": "q4",
+        "question": "Is multi-factor authentication mandatory?",
+        "question_type": "direct",
+        "expected_answer": "Employees must use multi-factor authentication when accessing company systems.",
+        "relevant_chunks": [
+            "chunk_0"
+        ],
+        "retrieved_ids": [
+            "chunk_0",
+            "chunk_55",
+            "chunk_73"
+        ],
+        "retrieved_context": "[1] IT security policy Employees must use multi-factor authentication when accessing company systems. Passwords must not be shared with other employees. All security incidents must be reported to the IT team.\n[2] 3d texture space from 2d exemplars. In: CVPR (2020) 13. Henzler, P., Rasche, V., Ropinski, T., Ritschel, T.: Single-image tomography: 3d volumes from 2d cranial x-rays. In: Eurographics (2018) 14. Hornik, K., Stinchcombe, M., White, H.: Multilayer feedforward networks are uni- versal approximators. Neural Networks (1989) 15. Jiang, C., Sud, A., Makadia, A., Huang, J., Nießner, M., Funkhouser, T.: Local implicit grid representations for 3d scenes. In: CVPR (2020) 16. Kajiya, J.T., Herzen, B.P.V.: Ray tracing volume densities. Computer Graphics (SIGGRAPH) (1984) 17. Kar, A., H¨ane, C., Malik, J.: Learning a multi-view stereo machine. In: NeurIPS (2017) 18. Kingma, D.P., Ba, J.: Adam: A method for stochastic optimization. In: ICLR (2015)\n[3]  ax tdz oz+tdz \u0010 dx dz −ox oz \u0011 ay tdz oz+tdz \u0010 dy dz −oy oz \u0011 −bz tdz oz+tdz 1 oz      (14) Factoring out a common expression that depends only on t gives us: t′ = tdz oz + tdz = 1 − oz oz + tdz (15) d′ =      ax \u0010 dx dz −ox oz \u0011 ay \u0010 dy dz −oy oz \u0011 −bz 1 oz     . (16)",
+        "source_registry": {
+            "1": {
+                "chunk_id": "chunk_0",
+                "content": "IT security policy Employees must use multi-factor authentication when accessing company systems. Passwords must not be shared with other employees. All security incidents must be reported to the IT team."
+            },
+            "2": {
+                "chunk_id": "chunk_55",
+                "content": "3d texture space from 2d exemplars. In: CVPR (2020) 13. Henzler, P., Rasche, V., Ropinski, T., Ritschel, T.: Single-image tomography: 3d volumes from 2d cranial x-rays. In: Eurographics (2018) 14. Hornik, K., Stinchcombe, M., White, H.: Multilayer feedforward networks are uni- versal approximators. Neural Networks (1989) 15. Jiang, C., Sud, A., Makadia, A., Huang, J., Nießner, M., Funkhouser, T.: Local implicit grid representations for 3d scenes. In: CVPR (2020) 16. Kajiya, J.T., Herzen, B.P.V.: Ray tracing volume densities. Computer Graphics (SIGGRAPH) (1984) 17. Kar, A., H¨ane, C., Malik, J.: Learning a multi-view stereo machine. In: NeurIPS (2017) 18. Kingma, D.P., Ba, J.: Adam: A method for stochastic optimization. In: ICLR (2015)"
+            },
+            "3": {
+                "chunk_id": "chunk_73",
+                "content": " ax tdz oz+tdz \u0010 dx dz −ox oz \u0011 ay tdz oz+tdz \u0010 dy dz −oy oz \u0011 −bz tdz oz+tdz 1 oz      (14) Factoring out a common expression that depends only on t gives us: t′ = tdz oz + tdz = 1 − oz oz + tdz (15) d′ =      ax \u0010 dx dz −ox oz \u0011 ay \u0010 dy dz −oy oz \u0011 −bz 1 oz     . (16)"
+            }
+        },
+        "generated_answer": "Yes, multi-factor authentication is mandatory for employees when accessing company systems according to the IT security policy provided."
+    },
+    {
+        "id": "q5",
+        "question": "How does NeRF use volume rendering?",
+        "question_type": "technical",
+        "expected_answer": "NeRF samples coordinates along camera rays, predicts colour and volume density using a neural network, and composites these values into an image using differentiable volume rendering.",
+        "relevant_chunks": [
+            "chunk_3",
+            "chunk_6",
+            "chunk_18",
+            "chunk_34"
+        ],
+        "retrieved_ids": [
+            "chunk_6",
+            "chunk_18",
+            "chunk_34"
+        ],
+        "retrieved_context": "[1] 2 B. Mildenhall, P. P. Srinivasan, M. Tancik et al. Input Images Optimize NeRF Render new views Fig. 1: We present a method that optimizes a continuous 5D neural radiance ﬁeld representation (volume density and view-dependent color at any continuous location) of a scene from a set of input images. We use techniques from volume rendering to accumulate samples of this scene representation along rays to render the scene from any viewpoint. Here, we visualize the set of 100 input views of the synthetic Drums scene randomly captured on a surrounding hemisphere, and we show two novel views rendered from our optimized NeRF representation. from a particular viewpoint we: 1) march camera rays through the scene to generate a sampled set of 3D points, 2) use those points and their corresponding 2D viewing directions as input to the neural network to produce an output set of colors and densities, and\n[2] NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis 5 (x,y,z,θ,ϕ) FΘ (RGBσ) 5D Input Position + Direction Output Color + Density Volume Rendering Ray 1 σ σ Rendering Loss g.t. g.t. 2 2 2 2 Ray 2 Ray 1 Ray Distance (b) (a) (c) (d) Ray 2 Fig. 2: An overview of our neural radiance ﬁeld scene representation and diﬀer- entiable rendering procedure. We synthesize images by sampling 5D coordinates (location and viewing direction) along camera rays (a), feeding those locations into an MLP to produce a color and volume density (b), and using volume ren- dering techniques to composite these values into an image (c). This rendering function is diﬀerentiable, so we can optimize our scene representation by mini- mizing the residual between synthesized and ground truth observed images (d). direction as a 3D Cartesian unit vector d. We approximate this continuous 5D scene representation with an\n[3] NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis 9 the corresponding camera poses and intrinsic parameters, and scene bounds (we use ground truth camera poses, intrinsics, and bounds for synthetic data, and use the COLMAP structure-from-motion package [39] to estimate these parameters for real data). At each optimization iteration, we randomly sample a batch of camera rays from the set of all pixels in the dataset, and then follow the hierarchical sampling described in Sec. 5.2 to query Nc samples from the coarse network and Nc + Nf samples from the ﬁne network. We then use the volume rendering procedure described in Sec. 4 to render the color of each ray from both sets of samples. Our loss is simply the total squared error between the rendered and true pixel colors for both the coarse and ﬁne renderings: L = X r∈R \u0014 ˆCc(r) −C(r) 2 2 +",
+        "source_registry": {
+            "1": {
+                "chunk_id": "chunk_6",
+                "content": "2 B. Mildenhall, P. P. Srinivasan, M. Tancik et al. Input Images Optimize NeRF Render new views Fig. 1: We present a method that optimizes a continuous 5D neural radiance ﬁeld representation (volume density and view-dependent color at any continuous location) of a scene from a set of input images. We use techniques from volume rendering to accumulate samples of this scene representation along rays to render the scene from any viewpoint. Here, we visualize the set of 100 input views of the synthetic Drums scene randomly captured on a surrounding hemisphere, and we show two novel views rendered from our optimized NeRF representation. from a particular viewpoint we: 1) march camera rays through the scene to generate a sampled set of 3D points, 2) use those points and their corresponding 2D viewing directions as input to the neural network to produce an output set of colors and densities, and"
+            },
+            "2": {
+                "chunk_id": "chunk_18",
+                "content": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis 5 (x,y,z,θ,ϕ) FΘ (RGBσ) 5D Input Position + Direction Output Color + Density Volume Rendering Ray 1 σ σ Rendering Loss g.t. g.t. 2 2 2 2 Ray 2 Ray 1 Ray Distance (b) (a) (c) (d) Ray 2 Fig. 2: An overview of our neural radiance ﬁeld scene representation and diﬀer- entiable rendering procedure. We synthesize images by sampling 5D coordinates (location and viewing direction) along camera rays (a), feeding those locations into an MLP to produce a color and volume density (b), and using volume ren- dering techniques to composite these values into an image (c). This rendering function is diﬀerentiable, so we can optimize our scene representation by mini- mizing the residual between synthesized and ground truth observed images (d). direction as a 3D Cartesian unit vector d. We approximate this continuous 5D scene representation with an"
+            },
+            "3": {
+                "chunk_id": "chunk_34",
+                "content": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis 9 the corresponding camera poses and intrinsic parameters, and scene bounds (we use ground truth camera poses, intrinsics, and bounds for synthetic data, and use the COLMAP structure-from-motion package [39] to estimate these parameters for real data). At each optimization iteration, we randomly sample a batch of camera rays from the set of all pixels in the dataset, and then follow the hierarchical sampling described in Sec. 5.2 to query Nc samples from the coarse network and Nc + Nf samples from the ﬁne network. We then use the volume rendering procedure described in Sec. 4 to render the color of each ray from both sets of samples. Our loss is simply the total squared error between the rendered and true pixel colors for both the coarse and ﬁne renderings: L = X r∈R \u0014 ˆCc(r) −C(r) 2 2 +"
+            }
+        },
+        "generated_answer": "NeRF uses volume rendering to accumulate samples of its continuous 5D neural radiance field representation along rays to render the scene from any viewpoint. Specifically, NeRF synthesizes images by sampling 5D coordinates (location and viewing direction) along camera rays, feeding those locations into an MLP to produce a color and volume density, and using volume rendering techniques to composite these values into an image. The rendering function is differentiable, allowing NeRF to optimize its scene representation by minimizing the residual between synthesized and ground truth observed images."
+    },
+    {
+        "id": "q6",
+        "question": "What is the capital of Australia?",
+        "question_type": "out_of_corpus",
+        "expected_answer": "I don't know based on the provided context.",
+        "relevant_chunks": [],
+        "retrieved_ids": [
+            "chunk_73",
+            "chunk_71",
+            "chunk_72"
+        ],
+        "retrieved_context": "[1]  ax tdz oz+tdz \u0010 dx dz −ox oz \u0011 ay tdz oz+tdz \u0010 dy dz −oy oz \u0011 −bz tdz oz+tdz 1 oz      (14) Factoring out a common expression that depends only on t gives us: t′ = tdz oz + tdz = 1 − oz oz + tdz (15) d′ =      ax \u0010 dx dz −ox oz \u0011 ay \u0010 dy dz −oy oz \u0011 −bz 1 oz     . (16)\n[2] 20 B. Mildenhall, P. P. Srinivasan, M. Tancik et al. Let us rewrite the projected point from Eqn. 9 as (axx/z, ayy/z, az +bz/z)⊤. The components of the new origin o′ and direction d′ must satisfy:     ax ox+tdx oz+tdz ay oy+tdy oz+tdz az + bz oz+tdz    =   o′ x + t′d′ x o′ y + t′d′ y o′ z + t′d′ z  . (10) To eliminate a degree of freedom, we decide that t′ = 0 and t = 0 should map to the same point. Substituting t = 0 and t′ = 0 Eqn. 10 directly gives our NDC space origin o′: o′ =   o′ x o′ y o′ z  =     ax ox oz ay oy oz az + bz oz    = π(o) . (11) This is exactly the\n[3] y o′ z  =     ax ox oz ay oy oz az + bz oz    = π(o) . (11) This is exactly the projection π(o) of the original ray’s origin. By substituting this back into Eqn. 10 for arbitrary t, we can determine the values of t′ and d′:   t′d′ x t′d′ y t′d′ z  =     ax ox+tdx oz+tdz −ax ox oz ay oy+tdy oz+tdz −ay oy oz az + bz oz+tdz −az −bz oz     (12) =      ax oz(ox+tdx)−ox(oz+tdz) (oz+tdz)oz ay oz(oy+tdy)−oy(oz+tdz) (oz+tdz)oz bz oz−(oz+tdz) (oz+tdz)oz      (13) =      ax tdz oz+tdz \u0010 dx dz −ox oz \u0011 ay tdz oz+tdz \u0010 dy dz −oy oz \u0011 −bz tdz oz+tdz 1 oz      (14)",
+        "source_registry": {
+            "1": {
+                "chunk_id": "chunk_73",
+                "content": " ax tdz oz+tdz \u0010 dx dz −ox oz \u0011 ay tdz oz+tdz \u0010 dy dz −oy oz \u0011 −bz tdz oz+tdz 1 oz      (14) Factoring out a common expression that depends only on t gives us: t′ = tdz oz + tdz = 1 − oz oz + tdz (15) d′ =      ax \u0010 dx dz −ox oz \u0011 ay \u0010 dy dz −oy oz \u0011 −bz 1 oz     . (16)"
+            },
+            "2": {
+                "chunk_id": "chunk_71",
+                "content": "20 B. Mildenhall, P. P. Srinivasan, M. Tancik et al. Let us rewrite the projected point from Eqn. 9 as (axx/z, ayy/z, az +bz/z)⊤. The components of the new origin o′ and direction d′ must satisfy:     ax ox+tdx oz+tdz ay oy+tdy oz+tdz az + bz oz+tdz    =   o′ x + t′d′ x o′ y + t′d′ y o′ z + t′d′ z  . (10) To eliminate a degree of freedom, we decide that t′ = 0 and t = 0 should map to the same point. Substituting t = 0 and t′ = 0 Eqn. 10 directly gives our NDC space origin o′: o′ =   o′ x o′ y o′ z  =     ax ox oz ay oy oz az + bz oz    = π(o) . (11) This is exactly the"
+            },
+            "3": {
+                "chunk_id": "chunk_72",
+                "content": "y o′ z  =     ax ox oz ay oy oz az + bz oz    = π(o) . (11) This is exactly the projection π(o) of the original ray’s origin. By substituting this back into Eqn. 10 for arbitrary t, we can determine the values of t′ and d′:   t′d′ x t′d′ y t′d′ z  =     ax ox+tdx oz+tdz −ax ox oz ay oy+tdy oz+tdz −ay oy oz az + bz oz+tdz −az −bz oz     (12) =      ax oz(ox+tdx)−ox(oz+tdz) (oz+tdz)oz ay oz(oy+tdy)−oy(oz+tdz) (oz+tdz)oz bz oz−(oz+tdz) (oz+tdz)oz      (13) =      ax tdz oz+tdz \u0010 dx dz −ox oz \u0011 ay tdz oz+tdz \u0010 dy dz −oy oz \u0011 −bz tdz oz+tdz 1 oz      (14)"
+            }
+        },
+        "generated_answer": "I don't know based on the provided context."
+    }
+]
