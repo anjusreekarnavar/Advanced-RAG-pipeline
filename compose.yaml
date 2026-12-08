@@ -1,0 +1,22 @@
+services:
+  rag-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: advanced-rag-pipeline:v1
+    container_name: rag-api
+
+    ports:
+      - "127.0.0.1:8800:8000"
+
+    environment:
+      OLLAMA_HOST: http://host.docker.internal:11434
+
+    volumes:
+      - ./lessons/lesson06/chroma_db:/app/lessons/lesson06/chroma_db
+      - rag-model-cache:/root/.cache/huggingface
+
+volumes:
+  rag-model-cache:
+    external: true
+    name: rag-model-cache
